@@ -3,6 +3,7 @@ import { Inter, Schibsted_Grotesk } from "next/font/google";
 import { SITE_URL, IS_PREVIEW } from "@/lib/site";
 import { PageTransition } from "@/components/shared/PageTransition";
 import { StructuredData } from "@/components/shared/StructuredData";
+import { WhatsAppButton } from "@/components/shared/WhatsAppButton";
 import "./globals.css";
 
 /**
@@ -70,6 +71,8 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
         <StructuredData />
         <PageTransition />
         {children}
+        {/* Also outside {children}: inside the smooth-scroll wrapper, fixed stops being fixed. */}
+        <WhatsAppButton />
       </body>
     </html>
   );

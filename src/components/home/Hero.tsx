@@ -176,10 +176,12 @@ export function Hero({ introPlaying }: { introPlaying: boolean }) {
         </div>
 
         {/* Slide indicators, bottom right, and a scroll cue. Both are affordances the cover was
-            missing: nothing said the photograph would change, and nothing said to keep going. */}
+            missing: nothing said the photograph would change, and nothing said to keep going.
+            The right offsets leave the bottom-right corner to the fixed WhatsApp button (52px at
+            16px in, 56px at 24px in from 992px) plus a 16px gap, so the two never overlap. */}
         <div
           ref={dotsRef}
-          className="absolute bottom-[26px] right-[28px] z-[2] hidden items-center gap-x-[7px] sm:flex lg:bottom-[73px] lg:right-[35px]"
+          className="absolute bottom-[26px] right-[84px] z-[2] hidden items-center gap-x-[7px] sm:flex lg:bottom-[73px] lg:right-[96px]"
           aria-hidden="true"
         >
           {HERO_SLIDES.map((_, i) => (

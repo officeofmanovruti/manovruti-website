@@ -14,7 +14,9 @@ import { MailFigure, PhoneFigure, PinFigure } from "../shared/figures";
  */
 export function Footer() {
   return (
-    <footer id="contact" className="footer-main overflow-hidden bg-black pb-[40px] pt-[56px] text-[rgba(255,255,255,0.6)] lg:pt-[112px]">
+    // pb-[96px], not 40: the fixed WhatsApp button is 52-56px tall and 16-24px off the bottom, and
+    // at the very end of the page it would otherwise sit on the last row of legal links.
+    <footer id="contact" className="footer-main overflow-hidden bg-black pb-[96px] pt-[56px] text-[rgba(255,255,255,0.6)] lg:pt-[112px]">
       <div className="container-page">
         {/* columns, all sharing a top edge */}
         <div className="footer__inner grid grid-cols-1 gap-x-[48px] gap-y-[48px] sm:grid-cols-2 lg:grid-cols-[minmax(0,1.2fr)_minmax(0,0.8fr)_minmax(0,0.7fr)_minmax(0,0.9fr)]">

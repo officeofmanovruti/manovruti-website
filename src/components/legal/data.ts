@@ -40,13 +40,15 @@ export interface LegalDoc {
 }
 
 const UPDATED = "24 September 2026";
+/** The privacy policy has its own date since the WhatsApp section was added; the terms did not change. */
+const PRIVACY_UPDATED = "2 December 2026";
 
 export const PRIVACY: LegalDoc = {
   eyebrow: "Legal",
   title: "Privacy policy",
   standfirst:
     "What this website collects, what it does not, and what happens to anything you send us.",
-  updated: UPDATED,
+  updated: PRIVACY_UPDATED,
   sections: [
     {
       heading: "Who this is about",
@@ -76,6 +78,13 @@ export const PRIVACY: LegalDoc = {
       ],
     },
     {
+      heading: "If you message us on WhatsApp",
+      body: [
+        "The WhatsApp button on each page is an ordinary link. Nothing is loaded from WhatsApp and nothing about your visit is sent to it unless you tap the button.",
+        "If you do, WhatsApp opens with a short greeting ready to send, and nothing is sent until you send it. The conversation then takes place on WhatsApp, which is operated by Meta under its own privacy policy, and we treat what you tell us there exactly as we treat an enquiry sent through the form.",
+      ],
+    },
+    {
       heading: "Who else sees it",
       body: [
         "Only the people who need to, and only for the reasons above:",
@@ -83,6 +92,7 @@ export const PRIVACY: LegalDoc = {
       list: [
         "Netlify, which hosts the site and receives form submissions on our behalf.",
         "Our email provider, which carries the message to us.",
+        "WhatsApp (Meta), if you choose to message us there.",
         "Anyone we are legally required to disclose it to.",
       ],
     },

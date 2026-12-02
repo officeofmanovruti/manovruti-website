@@ -32,6 +32,10 @@ export const CONTACT = {
   email: "officeofmanovruti@gmail.com",
   emailHref: "mailto:officeofmanovruti@gmail.com",
   address: ["215 Landmark", "Silvassa 396230", "UT of DNH & DD"],
+  // The same mobile as `phone`, at the client's request (2 Dec 2026). wa.me wants the number with
+  // country code and no "+" or spaces. The greeting is pre-filled so the first message says where
+  // the visitor came from; they can edit it before sending.
+  whatsappHref: `https://wa.me/919723087807?text=${encodeURIComponent("Hello Manovruti, I'd like to discuss a project.")}`,
 } as const;
 
 export const HEADER = {
